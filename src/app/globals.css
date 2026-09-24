@@ -1,6 +1,8 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
+@custom-variant dark (&:is(.dark *));
+
 @theme inline {
   --font-sans: var(--font-ibm-plex-sans);
   --font-serif: var(--font-ibm-plex-serif);
@@ -20,9 +22,21 @@
   --muted-foreground: #6b6964;
   --border: #d5d2c8;
   --ring: #1c1b18;
+  color-scheme: light;
+}
+
+.dark {
+  --background: #000000;
+  --foreground: #ffffff;
+  --muted: #1a1a1a;
+  --muted-foreground: #a3a3a3;
+  --border: #2a2a2a;
+  --ring: #ffffff;
+  color-scheme: dark;
 }
 
 @layer base {
+  html,
   body {
     @apply bg-background text-foreground;
   }

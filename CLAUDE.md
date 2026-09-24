@@ -28,6 +28,9 @@ domesticscience-co/
 │   │   ├── layout.tsx          # Root layout, font loading, metadata
 │   │   ├── page.tsx            # Landing page
 │   │   └── globals.css         # Tailwind config, design tokens
+│   ├── components/
+│   │   ├── theme-provider.tsx  # next-themes provider (system default)
+│   │   └── theme-toggle.tsx    # Fixed bottom-right light/dark toggle
 │   └── lib/
 │       └── utils.ts            # cn() helper for className merging
 ├── public/                     # Static assets
@@ -55,18 +58,18 @@ Centered landing page: title, subtitle, Instagram link.
 Tailwind v4 configuration using CSS-based setup:
 - `@import "tailwindcss"` - Framework import
 - `@theme inline` - Design token definitions
-- `:root` - Brand color scheme (no dark mode)
+- `:root` / `.dark` - Light and dark color schemes
 
 ## Styling System
 
 ### Brand palette
 
-| Token | Value | Use |
-|-------|-------|-----|
-| `--background` | `#ECEAE3` | Page background |
-| `--foreground` | `#1C1B18` | Body text |
+| Token | Light | Dark | Use |
+|-------|-------|------|-----|
+| `--background` | `#ECEAE3` | `#000000` | Page background |
+| `--foreground` | `#1C1B18` | `#FFFFFF` | Body text |
 
-Do not add a dark-mode variant unless explicitly requested. The landing page is a single cream background.
+Theme follows the system preference by default (`next-themes` with `defaultTheme="system"`). A fixed bottom-right toggle switches between light and dark.
 
 ### Fonts
 
@@ -86,7 +89,8 @@ All weights (100–700) and styles (normal, italic) are available.
 - **Layout:** vertically and horizontally centered on the viewport
 - **Typography:** serif for title/subtitle, mono for the Instagram label
 - **Title:** IBM Plex Serif Light, all uppercase, generous letter-spacing
-- **Color palette:** cream background `#ECEAE3`; avoid introducing additional brand colors without asking
+- **Color palette:** light mode cream `#ECEAE3` with dark text; dark mode black `#000000` with white text
+- **Theme:** system preference by default; `ThemeToggle` in the bottom-right corner overrides it
 
 ## shadcn/ui
 
