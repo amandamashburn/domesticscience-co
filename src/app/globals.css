@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-sans: var(--font-ibm-plex-sans);
+  --font-serif: var(--font-ibm-plex-serif);
+  --font-mono: var(--font-ibm-plex-mono);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+}
+
+:root {
+  --background: #eceae3;
+  --foreground: #1c1b18;
+  --muted: #e2dfd6;
+  --muted-foreground: #6b6964;
+  --border: #d5d2c8;
+  --ring: #1c1b18;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground;
+  }
+}
