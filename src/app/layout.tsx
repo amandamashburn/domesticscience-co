@@ -28,7 +28,7 @@ const ibmPlexMono = IBM_Plex_Mono({
 
 export const metadata: Metadata = {
   title: "Domestic Science",
-  description: "The art & discipline of household management.",
+  description: "Systems for households.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

@@ -6,7 +6,7 @@ export default function Home() {
           Domestic Science
         </h1>
         <p className="mt-5 font-serif text-base font-light text-foreground sm:text-lg">
-          The art & discipline of household management.
+          Systems for households.
         </p>
         <a
           href="https://www.instagram.com/domesticscience.co/"

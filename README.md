@@ -1,6 +1,6 @@
 # domesticscience.co
 
-Source code for [Domestic Science](https://domesticscience.co) — the art & discipline of household management.
+Source code for [Domestic Science](https://domesticscience.co) — Systems for households.
 
 **Live site:** [domesticscience.co](https://domesticscience.co)
 
